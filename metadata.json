@@ -1,0 +1,6 @@
+{
+  "name": "番茄爆款续写引擎",
+  "description": "专为爆款网文打造的AI续写助手，支持悬念拉满、疯狂打脸、极速爽点推进。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
